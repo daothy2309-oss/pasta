@@ -1,0 +1,181 @@
+.header{
+    background-color: #012231;
+}
+.logo{
+    width:auto;
+    height: 70px; 
+}
+.img{
+    width:100%;
+    height: 600px;
+
+}
+.card-header {
+    font-size: 3rem;       /* tăng kích thước chữ */
+    font-weight: bold;     /* chữ đậm */
+    text-align: center;    /* căn giữa */
+    display: flex;         /* dùng flex để căn giữa theo cả chiều ngang và dọc */
+    align-items: center;
+    justify-content: center;
+    height: 100px;  
+}   
+.banner img {
+    width: 100%;
+    height: 60vh;
+    object-fit: cover;
+}
+.feature-wrapper {
+    padding: 0 10px;
+}
+.feature-card {
+    padding: 25px;
+    position: relative;
+    min-height: 120px;
+}
+.active-card {
+    background: #012231;
+    padding: 60px 30px ;
+}
+.gray-card {
+    background: #ddd;
+     padding: 60px 30px ;
+
+}
+.feature-card .number {
+    position: absolute;
+    font-size: 20px;
+    top: 10px;
+    right: 15px;
+    font-weight: bold;
+    color: #fff;
+}
+.feature-card h5 {
+    color: #80ad47;
+    line-height: 1.4;
+    margin-top: 25px;
+    width: 100%;
+}
+.small-text {
+    color: #777;
+    font-size: 14px;
+}
+.custom-btn {
+    background-color: #80ad47;
+    color: #fff;
+    border-radius: 0;
+    border: none;
+    padding: 10px;
+}
+.custom-btn:hover {
+    background-color: #6e9a3a;
+}
+.cta {
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 150px;
+    position: relative;
+    color: #000;
+}
+.cta::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.3);
+}
+.cta-content {
+    position: relative;
+    z-index: 1;
+}
+.cta h2 {
+    font-weight: bold;
+}
+.footer {
+  background:#00131c;
+  color: #b6b6b6;
+}
+.footer-banner{
+    width: 100%;
+    height: 160px;
+    overflow: hidden;
+    position: relative;
+}
+.footer-banner img {
+    width:100% ;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 8%;
+}
+.footer-title {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.footer-text {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #b6b6b6;
+  font-size: 14px;
+}
+.footer-bottom {
+  background:#80ad47;
+  color: #fff;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+    .banner img {
+        height: 30vh;
+    }
+    .feature-card {
+        padding: 15px;
+        min-height: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .feature-card h5 {
+        margin: 0;
+        width: auto;
+        font-size: 16px;
+        color: #80ad47;
+    }
+    .feature-card .number {
+        position: static;
+        font-size: 16px;
+        color: #fff;
+        font-weight: 600;
+    }
+    .feature-wrapper p,
+    .feature-wrapper button {
+        margin-top: 10px;
+    }
+    .feature-wrapper {
+        padding: 0;
+        display: block;
+    }
+    .cta {
+        height: 150px;
+    }
+    .cta h2 {
+        font-size: 18px;
+    }
+    .footer {
+    text-align: left;
+    }
+  .footer-title {
+    margin-top: 10px;
+  }
+  .footer-text,
+  .footer-list li {
+    font-size: 13px;
+  }
+}   
